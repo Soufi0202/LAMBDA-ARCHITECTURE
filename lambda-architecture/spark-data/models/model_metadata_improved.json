@@ -1,0 +1,11 @@
+{
+  "model_name": "Logistic Regression",
+  "accuracy": 0.95,
+  "f1_score": 0.9499629629629629,
+  "training_time": 0.00780487060546875,
+  "training_date": "2025-12-07 15:10:54",
+  "num_features": 297,
+  "vocabulary_size": 297,
+  "dataset_balanced": true,
+  "ngrams_used": "(1,2)"
+}

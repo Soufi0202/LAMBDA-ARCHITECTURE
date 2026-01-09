@@ -1,0 +1,40 @@
+# Python dependencies for Lambda Architecture Project
+# Install with: pip install -r requirements.txt
+
+# Core Data Processing
+pandas==2.1.0
+numpy==1.24.3
+
+# Spark (for PySpark training)
+pyspark==3.5.0
+
+# Machine Learning (for simple training)
+scikit-learn==1.3.0
+joblib==1.3.2
+
+# NLP & Text Processing
+nltk==3.8.1
+textblob==0.17.1
+
+# Kafka
+kafka-python==2.0.2
+confluent-kafka==2.3.0
+
+# API & Web
+requests==2.31.0
+streamlit==1.28.0
+plotly==5.17.0
+
+# Database
+psycopg2-binary==2.9.7
+sqlalchemy==2.0.21
+
+# Utilities
+python-dotenv==1.0.0
+pyyaml==6.0.1
+pyarrow==13.0.0
+
+# Jupyter (optional - for notebooks)
+jupyter==1.0.0
+notebook==7.0.6
+ipython==8.17.2
